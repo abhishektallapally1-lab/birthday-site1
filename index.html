@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Enter Password</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial;
+    }
+    .box {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    }
+    input {
+      padding: 10px;
+      margin-top: 10px;
+      width: 200px;
+      border-radius: 10px;
+      border: 1px solid gray;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      background: #ff4b5c;
+      color: white;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+<div class="box">
+  <h2>Enter Password 💖</h2>
+  <input type="password" id="pass" placeholder="Enter password">
+  <br>
+  <button onclick="checkPass()">Unlock</button>
+</div>
+
+<script>
+function checkPass() {
+  var password = document.getElementById("pass").value.trim();
+  if (password === "palak18") {
+    window.location.href = "birthday.html";
+  } else {
+    alert("Wrong password 😅");
+  }
+}
+</script>
+</body>
+</html>
